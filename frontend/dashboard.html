@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>HealthCare+ Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<body>
+
+    <nav>
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="sugar-tracker.html">
+            Sugar Tracker
+        </a>
+
+        <a href="appointments.html">
+            Appointments
+        </a>
+
+        <a href="profile.html">
+            Profile
+        </a>
+
+        <a href="#" id="logoutBtn">
+            Logout
+        </a>
+
+    </nav>
+
+    <div class="container">
+
+        <h1>
+            Patient Dashboard
+        </h1>
+        <div class="stats-grid">
+
+    <div class="stat-card">
+
+        <h3>Average Sugar</h3>
+
+        <p id="avgSugar">
+            --
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Highest</h3>
+
+        <p id="highSugar">
+            --
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Lowest</h3>
+
+        <p id="lowSugar">
+            --
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Total Records</h3>
+
+        <p id="totalRecords">
+            --
+        </p>
+
+    </div>
+
+    </div>
+    <div class="card">
+
+    <h3>
+        Sugar Trend
+    </h3>
+
+    <canvas
+        id="sugarChart"
+    ></canvas>
+
+   </div>
+        <div class="dashboard-grid">
+
+            <!-- Patient Information -->
+
+            <div class="card">
+
+                <h3>
+                    Patient Information
+                </h3>
+
+                <div id="patientCard">
+                    Loading...
+                </div>
+
+            </div>
+
+            <!-- Latest Sugar -->
+
+            <div class="card">
+
+                <h3>
+                    Latest Blood Sugar
+                </h3>
+
+                <div id="sugarCard">
+                    Loading...
+                </div>
+
+            </div>
+
+            <!-- Appointments -->
+
+            <div class="card">
+
+                <h3>
+                    Upcoming Appointments
+                </h3>
+
+                <div id="appointmentCard">
+                    Loading...
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

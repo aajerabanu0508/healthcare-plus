@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Appointments</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="sugar-tracker.html">
+            Sugar Tracker
+        </a>
+
+        <a href="appointments.html">
+            Appointments
+        </a>
+
+        <a href="profile.html">
+            Profile
+        </a>
+
+    </nav>
+
+    <div class="container">
+
+        <h1>
+            Book Appointment
+        </h1>
+
+        <form id="appointmentForm">
+
+            <select
+                id="doctor_id"
+                required
+            >
+                <option value="">
+                    Select Doctor
+                </option>
+            </select>
+
+            <input
+                type="date"
+                id="appointment_date"
+                required
+            >
+
+            <input
+                type="time"
+                id="appointment_time"
+                required
+            >
+
+            <button type="submit">
+                Book Appointment
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+    <div class="container">
+
+        <h2>
+            My Appointments
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Doctor</th>
+
+                    <th>Specialization</th>
+
+                    <th>Date</th>
+
+                    <th>Time</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="appointmentsTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="js/appointments.js"></script>
+
+</body>
+
+</html>

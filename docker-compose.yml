@@ -1,0 +1,27 @@
+services:
+
+  backend:
+
+    build:
+      context: ./backend
+
+    ports:
+      - "5000:5000"
+
+    depends_on:
+      - postgres
+
+  postgres:
+
+    image: postgres:17
+
+    environment:
+
+      POSTGRES_USER: postgres
+
+      POSTGRES_PASSWORD: postgres
+
+      POSTGRES_DB: healthcare_plus
+
+    ports:
+      - "5432:5432"

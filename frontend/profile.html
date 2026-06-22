@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        HealthCare+ Profile
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            HealthCare+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="sugar-tracker.html">
+                Sugar Tracker
+            </a>
+
+            <a href="appointments.html">
+                Appointments
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </div>
+
+    </nav>
+
+    <div class="profile-container">
+
+        <!-- Left Card -->
+
+        <div class="profile-card">
+
+            <img
+                src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                alt="Patient"
+                class="profile-image"
+            >
+
+            <h2 id="patientName">
+                Loading...
+            </h2>
+
+            <p id="patientEmail">
+                Loading...
+            </p>
+
+        </div>
+
+        <!-- Right Card -->
+
+        <div class="profile-details">
+
+            <h2>
+                Profile Information
+            </h2>
+
+            <form id="profileForm">
+
+                <label>
+                    Age
+                </label>
+
+                <input
+                    type="number"
+                    id="age"
+                >
+
+                <label>
+                    Gender
+                </label>
+
+                <select id="gender">
+
+                    <option value="male">
+                        Male
+                    </option>
+
+                    <option value="female">
+                        Female
+                    </option>
+
+                    <option value="other">
+                        Other
+                    </option>
+
+                </select>
+
+                <label>
+                    Phone
+                </label>
+
+                <input
+                    type="text"
+                    id="phone"
+                >
+
+                <button type="submit">
+                    Update Profile
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+    <script src="js/profile.js"></script>
+
+</body>
+
+</html>

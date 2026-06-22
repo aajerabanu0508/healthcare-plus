@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>HealthCare+ Sugar Tracker</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="sugar-tracker.html">
+            Sugar Tracker
+        </a>
+
+        <a href="appointments.html">
+            Appointments
+        </a>
+
+        <a href="profile.html">
+            Profile
+        </a>
+
+    </nav>
+
+    <!-- Page Title -->
+
+    <h1>
+        Blood Sugar Tracker
+    </h1>
+
+    <!-- Add Sugar Record Form -->
+
+    <div class="container">
+
+        <h2>
+            Add New Reading
+        </h2>
+
+        <form id="sugarForm">
+
+            <input
+                type="number"
+                id="sugar_level"
+                placeholder="Enter Sugar Level (mg/dL)"
+                required
+            >
+
+            <select
+                id="measurement_type"
+                required
+            >
+
+                <option value="">
+                    Select Measurement Type
+                </option>
+
+                <option value="Fasting">
+                    Fasting
+                </option>
+
+                <option value="Before Meal">
+                    Before Meal
+                </option>
+
+                <option value="After Meal">
+                    After Meal
+                </option>
+
+                <option value="Bedtime">
+                    Bedtime
+                </option>
+
+            </select>
+
+            <textarea
+                id="notes"
+                placeholder="Notes (optional)"
+                rows="4"
+            ></textarea>
+
+            <button type="submit">
+                Add Record
+            </button>
+
+        </form>
+
+        <!-- Success/Error Message -->
+
+        <p id="message"></p>
+
+    </div>
+
+    <hr>
+
+    <!-- Sugar Records Table -->
+
+    <div class="container">
+
+        <h2>
+            Your Sugar Records
+        </h2>
+
+        <table border="1">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>
+                        Sugar Level
+                    </th>
+
+                    <th>
+                        Measurement Type
+                    </th>
+
+                    <th>
+                        Notes
+                    </th>
+
+                    <th>
+                        Date & Time
+                    </th>
+
+                    <th>
+                        Action
+                    </th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="recordsTable">
+
+                <!-- Data Loaded By JS -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="js/sugar.js"></script>
+
+</body>
+</html>
